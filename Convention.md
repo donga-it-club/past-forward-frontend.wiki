@@ -177,3 +177,9 @@ ex) button ⭕ btn ❌
   Component={SomeComponent}
 />
 ```
+
+### 참고 자료
+
+[[공부] 나만의 코딩 컨벤션 (react)](https://2mojurmoyang.tistory.com/178)
+
+[React JS - Naming convention](https://dev.to/kristiyan_velkov/react-js-naming-convention-lcg?utm_source=oneoneone)
