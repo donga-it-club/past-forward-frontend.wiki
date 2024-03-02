@@ -48,17 +48,19 @@ Icon | 코드 | 타입 | 설명
 ### Branch 전략
 
 ⛏️ **브랜치 만들기(`feature/{기능명}`)**
-기능명은 `소문자`로 작성하되 두 글자 이상인 경우 `하이픈(-)`으로 연결한다.
-ex) feature/kakao-login
+`GitHub Flow` 방식으로 진행
 
-
-- main(최종 배포 끝난 후)
-  - feature(개발용)
+- main
+  - feature(기능 개발용)
     - 기능 이름 ex) feature/login
 
-fork 떠서 각자 깃헙 레포에서 feature/ㅇㅇㅇ 브랜치를 생성한 후,
-개발을 진행하고 donga-it 깃헙 레포로 pull request 날림. 
-(merge시 branch 삭제하며, Squash merge 하면 됨)
+main 브랜치에서 기능을 개발할 브랜치를 생성하면 됨
+(merge시 Squash merge 진행)
+
+### 참고 자료
+[Git Branch 전략 비교 - Git Flow vs GitHub Flow](https://devocean.sk.com/blog/techBoardDetail.do?ID=165571&boardType=techBlog)
+
+[Git branch 전략(Git-Flow, Github-Flow, Gitlab-Flow)](https://velog.io/@kw2577/Git-branch-전략)
 
 ---
 
