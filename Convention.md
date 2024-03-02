@@ -48,7 +48,11 @@ Icon | 코드 | 타입 | 설명
 ### Branch 전략
 
 ⛏️ **브랜치 만들기(`feature/{기능명}`)**
-기능명은 소문자로 작성하되 두 글자 이상인 경우 하이픈(-)으로 연결한다. ex) feature/FE/kakao-login
+
+기능명은 소문자로 작성하되 두 글자 이상인 경우 하이픈(-)으로 연결한다. 
+
+ex) feature/FE/kakao-login
+
 `GitHub Flow` 방식으로 진행
 
 - main
@@ -56,7 +60,7 @@ Icon | 코드 | 타입 | 설명
     - 기능 이름 ex) feature/login
 
 main 브랜치에서 기능을 개발할 브랜치를 생성하면 됨
-(merge시 Squash merge 진행)
+(merge시 **Squash merge** 진행)
 
 ### 참고 자료
 [Git Branch 전략 비교 - Git Flow vs GitHub Flow](https://devocean.sk.com/blog/techBoardDetail.do?ID=165571&boardType=techBlog)
